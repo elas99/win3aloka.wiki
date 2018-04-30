@@ -1,25 +1,17 @@
 Welcome to the win3aloka wiki!
-'
-
-
-!"!!!
-
-EG HEITI ELAS OG FELAGINN MIINN HILMAS ERUM SAMAN AD GERA VEKREFNI
-
-
-
-
-HLAKKAR TIL AD SEGJHA YKKUR MEIRA!!! 
-
+Elas Og Hilmar
 
 DAGUR 1
 SKRÓP
 
-DAGUYR 2
+DAGUR 2
+Við installuðum SQL
+Og bjóum til Github
 
+DAGUR 3
+SKRÓP
 
-VID INSTALLUDUM SAQL n Stuff
-BJOUM TIL GITHUB
-
+DAGUR 4 
+Við bjóum til users og gerðum fyrstu tvo liðina þar sem við gerum notandanafn á kennörum og nemendum
 
 
