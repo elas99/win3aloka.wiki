@@ -6,12 +6,16 @@ SKRÓP
 
 DAGUR 2
 Við installuðum SQL
-Og bjóum til Github
+Og bjuggum
+ til Github
 
 DAGUR 3
 SKRÓP
 
 DAGUR 4 
-Við bjóum til users og gerðum fyrstu tvo liðina þar sem við gerum notandanafn á kennörum og nemendum
+Við bjuggum til users og gerðum fyrstu tvo liðina þar sem við gerum notandanafn á kennörum og nemendum
+
+DAGUR 5
+Kláruðum að búa til organizational units og groups
 
 
