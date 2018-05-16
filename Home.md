@@ -18,4 +18,8 @@ Við bjuggum til users og gerðum fyrstu tvo liðina þar sem við gerum notanda
 DAGUR 5
 Kláruðum að búa til organizational units og groups
 
+DAGUR 6
+Próf
 
+Dagur 7
+settum upp vefsíðurnar fyrir hvern notanda og gerðum db_owner á tölvubrautina og kennarana með sql
